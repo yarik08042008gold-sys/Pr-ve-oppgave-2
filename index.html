@@ -1,0 +1,71 @@
+<!doctype html>
+<html lang="nb">
+  <head>
+    <meta charset="utf-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1">
+    <title>IMM AS | Timeregistrering</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="script.js" defer></script>
+  </head>
+  <body>
+    <header>
+      <div class="header-inner">
+        <img src="IMM_logo_ny.png" alt="Innherred moped og MC AS">
+        <div class="header-label">
+          Timeregistrering
+          <span>For ansatte</span>
+        </div>
+      </div>
+    </header>
+
+    <main>
+      <div class="intro">
+        <div>
+          <p class="eyebrow">IMM AS / ARBEIDSTID</p>
+          <h1>Registrer arbeidsdagen</h1>
+          <p>Velg din testbruker og registrer når du kommer og går.</p>
+        </div>
+
+        <div class="timebar">
+          <span id="date"></span>
+          <strong id="clock"></strong>
+        </div>
+      </div>
+
+      <section class="panel" aria-labelledby="heading">
+        <h2 id="heading">Din registrering</h2>
+
+        <label for="employee">Velg ansatt (testbruker)</label>
+        <select id="employee">
+          <option value="01">Ansatt 01</option>
+          <option value="02">Ansatt 02</option>
+          <option value="03">Ansatt 03</option>
+        </select>
+
+        <p id="status" role="status" aria-live="polite">Ikke på jobb</p>
+
+        <div class="actions">
+          <button id="start">Start arbeidsdag</button>
+          <button id="end">Avslutt arbeidsdag</button>
+        </div>
+
+        <div class="records">
+          <div>
+            <span>Starttid</span>
+            <strong id="startTime">–</strong>
+          </div>
+          <div>
+            <span>Sluttid</span>
+            <strong id="endTime">–</strong>
+          </div>
+          <div>
+            <span>Arbeidstid</span>
+            <strong id="duration">–</strong>
+          </div>
+        </div>
+
+        <p id="message" role="status" aria-live="polite">Ingen registrering ennå.</p>
+      </section>
+    </main>
+  </body>
+</html>
